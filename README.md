@@ -24,7 +24,7 @@ to test. Scanning systems without authorization is illegal in most places.
 ## Install
 
 ```bash
-git clone https://github.com/yourusername/netrecon.git
+git clone https://github.com/abderrr101/netrecon.git
 cd netrecon
 python3 -m venv venv
 source venv/bin/activate    # venv\Scripts\activate on Windows
