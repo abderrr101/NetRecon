@@ -1,11 +1,10 @@
 # NetRecon
 
-A small command-line toolkit for basic network reconnaissance. Wraps a few
-common lookups (IP/GeoIP, WHOIS, DNS, HTTP headers, SSL cert info, and a
-simple port scanner) behind one CLI with a Rich-based UI.
+A small command-line toolkit for basic network reconnaissance :D Wraps a few
+common lookups (IP/GeoIP, WHOIS, DNS, HTTP headers, SSL cert info, and a simple port scanner) behind one CLI with a Rich-based UI 
 
-Only use the port scanner against hosts you own or have explicit permission
-to test. Scanning systems without authorization is illegal in most places.
+Only use the port scanner against hosts u own or have explicit permission D:
+to test. Scanning systems without authorization is illegal in most places :)
 
 ## Features
 
@@ -19,7 +18,7 @@ to test. Scanning systems without authorization is illegal in most places.
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.9+ 
 
 ## Install
 
@@ -51,7 +50,7 @@ python3 main.py --ports example.com
 python3 main.py --ports example.com --port-range 1-1024
 python3 main.py --all example.com
 ```
-
+(Just run the main file, no need to complicate things:)
 `--help` lists all options.
 
 ## Project layout
@@ -96,6 +95,6 @@ MIT, see [LICENSE](LICENSE).
 
 ## Disclaimer
 
-This tool is for educational and authorized testing use only. You're
-responsible for how you use it.
+This tool is for educational and authorized testing use only u're
+responsible for how u use it( I'm serious abt this Hackers usually use these tools to discover their targets, so consider them educational tools and nothing more )
 # NetRecon
